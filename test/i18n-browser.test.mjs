@@ -207,7 +207,7 @@ const BROWSER_LOCALES = {
     title: (type) => `Localização no navegador-${type}`,
     toolbarLabel: 'Controles de visualização do diagrama',
     finder: { hidden: false, title: 'Encontrar um nó', searchLabel: 'Pesquisar nós do diagrama' },
-    route: { hidden: false, title: 'Escolher um nó inicial', label: 'Limpar rota traçada' },
+    route: { hidden: false, title: 'Clique onde a rota começa', label: 'Limpar rota traçada' },
     exportLabel: 'Exportar diagrama',
     exportMenuLabel: 'Exportar',
     exportMenuText: /Copiar diagrama/,
