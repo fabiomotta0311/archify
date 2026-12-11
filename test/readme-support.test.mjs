@@ -12,6 +12,7 @@ const readmes = [
   { file: 'README_ZH.md', contributing: '## 参与贡献', contributors: '## 贡献者' },
   { file: 'README_JA.md', contributing: '## コントリビュート', contributors: '## コントリビューター' },
   { file: 'README_KO.md', contributing: '## 기여하기', contributors: '## 기여자' },
+  { file: 'README_PT-BR.md', contributing: '## Contribuir', contributors: '## Contribuidores' },
 ];
 
 test('every README language places the maintainer support QR codes after contributing', () => {
@@ -36,6 +37,7 @@ const supportBadges = [
   { file: 'README_ZH.md', heading: '支持 Archify' },
   { file: 'README_JA.md', heading: 'Archify を支援する' },
   { file: 'README_KO.md', heading: 'Archify 지원하기' },
+  { file: 'README_PT-BR.md', heading: 'Apoiar o Archify' },
 ];
 
 function checkSupportLink(text, heading, file) {

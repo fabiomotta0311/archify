@@ -16,6 +16,7 @@ const readmes = [
   ['README_ZH.md', '## 快速开始', '### 1. 安装', '感谢每一位参与构建 Archify 的人'],
   ['README_JA.md', '## クイックスタート', '### 1. インストール', 'Archify の開発を支えてくれたすべての人に感謝します'],
   ['README_KO.md', '## 빠른 시작', '### 1. 설치', 'Archify를 함께 만들어 준 모든 분께 감사합니다'],
+  ['README_PT-BR.md', '## Início rápido', '### 1. Instalar', 'Agradecemos a todos que ajudaram a construir o Archify'],
 ];
 
 function read(relativePath) {

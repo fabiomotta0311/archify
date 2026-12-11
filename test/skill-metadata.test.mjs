@@ -226,6 +226,7 @@ test('every README documents the once-per-conversation default and all mode swit
     'README_ZH.md': /每次对话最多提一次/,
     'README_JA.md': /会話につき一度だけ/,
     'README_KO.md': /대화당 한 번만/,
+    'README_PT-BR.md': /no máximo uma vez por conversa/,
   };
   for (const [name, frequency] of Object.entries(readmes)) {
     const readme = readFileSync(path.join(repositoryRoot, name), 'utf8');

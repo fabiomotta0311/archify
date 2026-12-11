@@ -264,8 +264,8 @@ test('DeepSeek Harness documentation runs the integration docs contract without 
   }
 });
 
-test('five README languages and changelog use documentation checks and preserve mixed product gates', () => {
-  const readmes = ['README.md', 'README_EN.md', 'README_ZH.md', 'README_JA.md', 'README_KO.md'];
+test('six README languages and changelog use documentation checks and preserve mixed product gates', () => {
+  const readmes = ['README.md', 'README_EN.md', 'README_ZH.md', 'README_JA.md', 'README_KO.md', 'README_PT-BR.md'];
   const available = ['readme-showcase', 'readme-support', 'cursor-onboarding', 'llms-txt', 'skill-metadata',
     'preview-contract', 'community-proof-intake', 'real-repository-proof', 'workflow-compiler']
     .map(name => `test/${name}.test.mjs`);
