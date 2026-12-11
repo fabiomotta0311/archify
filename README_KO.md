@@ -19,7 +19,8 @@
   <a href="#community"><strong>커뮤니티</strong></a> &nbsp;·&nbsp;
   <a href="./README.md"><strong>English</strong></a> &nbsp;·&nbsp;
   <a href="./README_ZH.md"><strong>简体中文</strong></a> &nbsp;·&nbsp;
-  <a href="./README_JA.md"><strong>日本語</strong></a>
+  <a href="./README_JA.md"><strong>日本語</strong></a> &nbsp;·&nbsp;
+  <a href="./README_PT-BR.md"><strong>Português (Brasil)</strong></a>
 </p>
 
 <p align="center">
