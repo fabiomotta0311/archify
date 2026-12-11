@@ -203,6 +203,21 @@ const BROWSER_LOCALES = {
     },
     shareCardFailure: 'ไม่พร้อมใช้งาน 2D canvas context สำหรับ การ์ดแชร์',
   },
+  'pt-BR': {
+    title: (type) => `Localização no navegador-${type}`,
+    toolbarLabel: 'Controles de visualização do diagrama',
+    finder: { hidden: false, title: 'Encontrar um nó', searchLabel: 'Pesquisar nós do diagrama' },
+    route: { hidden: false, title: 'Clique onde a rota começa', label: 'Limpar rota traçada' },
+    exportLabel: 'Exportar diagrama',
+    exportMenuLabel: 'Exportar',
+    exportMenuText: /Copiar diagrama/,
+    presetBadges: {
+      'signal-flow': { header: 'FLUXO DE SINAL', plate: 'none' },
+      blueprint: { header: 'PLANTA / REV 01', plate: '' },
+      editorial: { header: 'EDITORIAL / NOTA DE CAMPO', plate: 'ARCHIFY / PLACA 04' },
+    },
+    shareCardFailure: 'Contexto de canvas 2D indisponível para Cartão de Compartilhamento',
+  },
 };
 
 async function assertLocalizedViewer(browser, locale, expected) {
@@ -379,6 +394,17 @@ test('real Chrome keeps Thai Viewer controls, exports, and accessibility labels 
   const browser = new ChromeVisualBrowser(chromePath);
   try {
     await assertLocalizedViewer(browser, 'th', BROWSER_LOCALES.th);
+  } finally {
+    await browser.close();
+  }
+});
+
+test('real Chrome keeps Brazilian Portuguese Viewer controls, exports, and accessibility labels localized', {
+  skip: chromePath ? false : 'Set ARCHIFY_CHROME to run the real browser localization regression.',
+}, async () => {
+  const browser = new ChromeVisualBrowser(chromePath);
+  try {
+    await assertLocalizedViewer(browser, 'pt-BR', BROWSER_LOCALES['pt-BR']);
   } finally {
     await browser.close();
   }

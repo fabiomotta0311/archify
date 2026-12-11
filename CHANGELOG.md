@@ -18,6 +18,7 @@ All notable changes are documented here. Format loosely follows [Keep a Changelo
 
 ### Added
 
+- **Bundled Brazilian Portuguese (`pt-BR`) Viewer locale catalog.** `meta.locale: "pt-BR"` selects a complete bundled Brazilian Portuguese Viewer catalog without `meta.translations`. Thanks to [@fabiomotta0311](https://github.com/fabiomotta0311).
 - **Bundled Thai (`th`) Viewer locale catalog (#1513).** `meta.locale: "th"` selects a complete bundled Thai Viewer catalog without `meta.translations`. Thanks to [@thititongumpun](https://github.com/thititongumpun).
 - **In-repo deterministic corpus replay tool (#1626).** `scripts/replay-corpus.mjs` compares rendered HTML/SVG hashes, exit codes, diagnostics, quality metrics, and durations across Git revisions.
 
